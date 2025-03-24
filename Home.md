@@ -6,7 +6,7 @@ PersonAI
 ## 1.B. Long-Term Vision Statement
 
 ### 1.B.1 Goals
-We want to give people the freedom to create, share, and interact with personalized AI
+We want to give users an easy-to-use platform for creating their own AI chatbots, allowing them to develop intelligent, responsive, and adaptable virtual assistance that are suited to their unique needs. By providing tools, resources, and assistance we hope to make AI chatbot creation more accessible to users of all skill levels, from beginners to seasoned developers. Our mission is to inspire innovation, encourage creativity, and empower organizations, schools, and individuals to use AI technology to improve communication, automate processes, and enhance user experiences.
 
 ### 1.B.2 Idea Origination
 Various unique AI characters and companions in pop culture media such as:

@@ -19,7 +19,7 @@ Cortana from Halo
 And many more. They are all unique with their own personalities ranging from elegant butler like Jarvis, curious like WALL-E, playful like Cortana, or sinister like GlaDOS.
 
 ### 1.B.3 Purpose/Value/Mission
-Innovation, fun, inspiring
+Our mission is to empower people through AI that is specific to their own requirements, tastes, and ambitions. We think that AI should be more than a tool; it should provide and intuitive and personalized experience that boosts productivity, creativity, and daily interactions. Our objective is to make AI more accessible, intelligent, and really personalized, so that everyone may benefit from technology that knows them. We prioritize innovation, user empowerment, and ethical AI development, and we want to build a future in which artificial intelligence smoothly integrates into people's lives while preserving privacy, individuality, and personal expression.  
 
 ### 1.B.4 Key Questions
 How can we give people tools to make ai chatbots? How can we give people companionship with AI?

@@ -139,6 +139,16 @@ We will utilize a demographically diverse sample for user testing in order to pr
 We would use data analysis to analyze feedback and to see if it is representative of the overall user population and whether improvements lead to better user satisfaction across all demographics. We would also use feedback bias metrics we could analyze data from various user groups on a regular basis to look for feedback bias like comparing and contrasting the satisfaction levels of users across the various age groups. 
 
 
+# 2: Cultural Policy
+
+# 3: Ethics Policy
+
+## 3.A Core Items
+
+## 3.B Board
+
+# 4: Youtube Presentation
+
 # 5: References
 
 [1] C. Bronsdon, “Understanding latency in AI: What it is and how it works,” Galileo AI, https://www.galileo.ai/blog/understanding-latency-in-ai-what-it-is-and-how-it-works (accessed Mar. 11, 2025).

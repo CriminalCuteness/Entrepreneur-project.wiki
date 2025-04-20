@@ -139,17 +139,30 @@ We will utilize a demographically diverse sample for user testing in order to pr
 We would use data analysis to analyze feedback and to see if it is representative of the overall user population and whether improvements lead to better user satisfaction across all demographics. We would also use feedback bias metrics we could analyze data from various user groups on a regular basis to look for feedback bias like comparing and contrasting the satisfaction levels of users across the various age groups. 
 
 
-# 2: Cultural Policy
+## 2: Cultural Policy
 
-# 3: Ethics Policy
+### 2.A. Core Values 
+As an AI focused tech company, PersonAI holds creativity as a paramount core value to the company. Being able to think outside the box and bring creative new ideas to the world whether it be interesting feature ideas for our platform or industry solutions is a must have. Another core value of PersonAI is enthusiasm. At PersonAI, we believe what separates the good from the great is a genuine passion for their work. Having enthusiasm for our work means we are excited and care for the work we do beyond just an obligation to deliver. Last up, PersonAI greatly values integrity. We understand that in any business, especially a technology focused one, we are responsible for the well-being of our clients as well as the greater society when we research, develop, and release technological services to the world. By being transparent with our operations, being open to criticism, and taking accountability for our actions, we show that we have integrity. 
 
-## 3.A Core Items
+### 2.B. Motivation
+Since PersonAI will be a new company, growth is an obvious motivation for us. With limited capital and resources, we can only do so much. The more we grow, the more capital and resources we have to bring our ideas and visions for AI innovations into reality. Therefore, growth is an important motivation for PersonAI at this early stage. Another primary motivation for us is innovation. AI has been a rapidly expanding sector and with so much attention put on AI currently, we want to seize this opportunity to innovate on AI, particularly with creating unique AI personalities and constructs. The last primary motivation for PersonAI is our ability to bring joy. As it stands now, AI has been primarily used to generate mostly homogenous answers to internet queries users have as a alternative to manually searching things up. As previously mentioned, we hope to allow users to create and share their own unique AI personalities leading to unique experiences beyond a simple internet searching tool. We want users to create AI constructs they can interact with in more entertaining, whimsical, and meaningful ways. If by doing this we can bring more joy in using AI to the world, then we want to do it.
 
-## 3.B Board
+### 2.C. Summary
+Enthusiasm, Creativity, Integrity, Growth, Innovation, Joy.
 
-# 4: Youtube Presentation
+## 3: Ethics Policy
 
-# 5: References
+### 3.A Core Items
+Transparency: Like any business, we are aware that we have an ethical obligation to be transparent about our operations and practices; especially regarding data collection practices. PersonAI strives to maintain transparency to users by informing them of what we do with user data such as favorite AI personalities, frequent AI use cases, favorite AI themes, etc. Regarding other stakeholders whom have interests in our operations, we will maintain an online bulletin board containing posts of ongoing projects or innovations we may have.
+User Safety: In order to prevent any harm and ensure the safety of users on our platform, there will be safety measures taken. There will be technical restraints on AI on our platform that will prevent AI generated responses from behaving inappropriately including encouraging self-harm or suicide, misinformation on real world events, or encouraging acts of crime.
+Responsibility: we understand that as a business entity, all of our actions may have underlying consequences on a societal level. We will heed care to thoroughly assess any and all actions we take, their consequences, and their alternatives before we act. We will also take full responsibility for any negative effects our actions may cause and work to rectify them appropriately and with due diligence.
+
+
+### 3.B Board
+
+## 4: Youtube Presentation
+
+## 5: References
 
 [1] C. Bronsdon, “Understanding latency in AI: What it is and how it works,” Galileo AI, https://www.galileo.ai/blog/understanding-latency-in-ai-what-it-is-and-how-it-works (accessed Mar. 11, 2025).
  

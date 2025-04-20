@@ -169,3 +169,11 @@ Responsibility: we understand that as a business entity, all of our actions may 
 [2] M. Chauhan, “A simple overview of RNN, LSTM and attention mechanism | by Manu Chauhan | the startup | medium,” Medium, https://medium.com/swlh/a-simple-overview-of-rnn-lstm-and-attention-mechanism-9e844763d07b (accessed Mar. 12, 2025).
  
 [3] K. Lang, “TikTok algorithm guide 2025: How to get your videos on fyps,” Buffer, https://buffer.com/resources/tiktok-algorithm/ (accessed Mar. 3, 2025). 
+
+[4] N. Al Mazrouei, “Emotion AI: Transforming Human-Machine Interaction,” Trendsresearch.org, Feb. 17, 2025. https://trendsresearch.org/insight/emotion-ai-transforming-human-machine-interaction/?srsltid=AfmBOopqbJw8eWwMdBROmhifSiHxexDPLq7XluXcCxr1gTb3aWIwm6av  (accessed Mar. 12, 2025).
+
+[5] I. ur Rehman, “Facebook-Cambridge Analytica data harvesting: What you need to know,” University of Nebraska - Lincoln, 2019. Available: https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=5833&context=libphilprac 
+
+[6] J. Buolamwini, “Actionable Auditing: Investigating the Impact of Publicly Naming Biased Performance Results of Commercial AI Products – MIT Media Lab,” MIT Media Lab, 2019. https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/
+
+[7] MARY LOUIS and MONICA DOUGLAS, on behalfofthemselves and similarly situated persons, and COMMUNITY ACTION AGENCY OF SOMERVILLE, INC, v. SAFERENT SOLUTIONS, LLC, and METROPOLITAN MANAGEMENT GROUP, LLC, vol. Case No. 22cvI 0800-AK. Available: https://www.justice.gov/crt/case-document/file/1562776/dl

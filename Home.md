@@ -159,6 +159,8 @@ Responsibility: we understand that as a business entity, all of our actions may 
 
 
 ### 3.B Board
+Andrew Ng: Dr. Andrew Ng is a widely recognized AI pioneer who co-founded Coursera and has held important positions at DeepLearningAI, LandingAI, and Google Brain. In 2011, he launched Stanford's MOOC platform by presenting a Machine Learning course to over 100,000 students. As former Chief Scientist at Baidu, he oversaw a big AI team and helped create worldwide AI strategy. Dr. Ng has over 200 research articles published and was nominated to the Time100 AI list for 2023. He holds degrees from CMU, MIT, and UC Berkeley and continues to promote AI education and innovation through numerous organizations and social media. We chose Dr. Ng because of his leadership, knowledge, and influential presence in the AI field. With his experience in leading major organizations show his full ability to drive innovation and scale successful ventures. He has extensive experience in both academia and industry, having directed AI initiatives at Baidu and co-founding Google Brain. His significant research history, worldwide renown and dedicated AI education distinguished him as a visionary capable of providing strategic counsel, credibility, and key contacts to help a firm thrive. 
+
 
 ## 4: Youtube Presentation
 
@@ -177,3 +179,5 @@ Responsibility: we understand that as a business entity, all of our actions may 
 [6] J. Buolamwini, “Actionable Auditing: Investigating the Impact of Publicly Naming Biased Performance Results of Commercial AI Products – MIT Media Lab,” MIT Media Lab, 2019. https://www.media.mit.edu/publications/actionable-auditing-investigating-the-impact-of-publicly-naming-biased-performance-results-of-commercial-ai-products/
 
 [7] MARY LOUIS and MONICA DOUGLAS, on behalfofthemselves and similarly situated persons, and COMMUNITY ACTION AGENCY OF SOMERVILLE, INC, v. SAFERENT SOLUTIONS, LLC, and METROPOLITAN MANAGEMENT GROUP, LLC, vol. Case No. 22cvI 0800-AK. Available: https://www.justice.gov/crt/case-document/file/1562776/dl
+
+[8] A. Ng, “About Andrew Ng ,” andrewng.org, https://www.andrewng.org/about/ (accessed Apr. 15, 2025). Available: https://www.andrewng.org/about/ 
